@@ -5,6 +5,8 @@
 > 🛡️ **Catches 91% of spam. Keeps genuine emails safe.**
 > Built, benchmarked, and deployed as a working Streamlit application.
 
+🚀 **Live Demo:** [spam-email-detector-adnan.streamlit.app](https://spam-email-detector-adnan.streamlit.app/)
+
 ---
 
 ## 🎯 The Problem
@@ -147,7 +149,11 @@ Naive Bayes           Character TF-IDF
 
 ## 🌐 Try the Application
 
-The trained model is deployed through a simple Streamlit interface.
+The trained model is deployed through a simple Streamlit interface:
+
+👉 **Live App:** [https://spam-email-detector-adnan.streamlit.app/](https://spam-email-detector-adnan.streamlit.app/)
+
+### Run Locally
 
 **1. Install dependencies**
 ```bash
